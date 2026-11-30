@@ -1,0 +1,28 @@
+:root { --ink: #16181d; --soft: #5b6270; --line: #e3e6ec; --paper: #ffffff; --wash: #f4f7fc; --accent: #0a84ff; }
+@media (prefers-color-scheme: dark) {
+  :root { --ink: #eef0f4; --soft: #a3aab8; --line: #2b303a; --paper: #14171c; --wash: #1b1f26; --accent: #4da3ff; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+header, main, footer { max-width: 720px; margin: 0 auto; padding: 0 20px; }
+header { display: flex; align-items: center; gap: 12px; padding-top: 22px; padding-bottom: 22px; }
+header img { width: 40px; height: 40px; border-radius: 10px; }
+header a.name { font-weight: 600; font-size: 19px; color: var(--ink); text-decoration: none; }
+header nav { margin-left: auto; display: flex; gap: 18px; font-size: 15px; }
+a { color: var(--accent); }
+h1 { font-size: 34px; line-height: 1.2; margin: 26px 0 10px; letter-spacing: -0.01em; }
+h2 { font-size: 21px; margin: 34px 0 8px; }
+p, li { color: var(--ink); }
+.lede { font-size: 20px; color: var(--soft); margin-top: 0; }
+.hero { text-align: center; padding: 30px 0 10px; }
+.hero img { width: 112px; height: 112px; border-radius: 26px; box-shadow: 0 10px 30px rgba(10, 132, 255, 0.25); }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; padding: 0; margin: 22px 0; list-style: none; }
+.cards li { background: var(--wash); border: 1px solid var(--line); border-radius: 16px; padding: 16px; }
+.cards strong { display: block; margin-bottom: 4px; }
+.cards span { color: var(--soft); font-size: 15px; }
+.note { background: var(--wash); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; }
+.updated { color: var(--soft); font-size: 15px; }
+table { border-collapse: collapse; width: 100%; font-size: 15px; margin: 10px 0; }
+th, td { text-align: left; vertical-align: top; padding: 9px 10px; border-bottom: 1px solid var(--line); }
+th { color: var(--soft); font-weight: 600; }
+footer { border-top: 1px solid var(--line); margin-top: 48px; padding-top: 18px; padding-bottom: 40px; color: var(--soft); font-size: 15px; display: flex; gap: 18px; flex-wrap: wrap; }
